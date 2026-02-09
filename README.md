@@ -1,0 +1,2 @@
+# empty-try
+try
